@@ -1,16 +1,20 @@
-## Hi there 👋
+# Greetings, I'm BeagleMendoza 📷
 
-<!--
-**BeagleMendoza/BeagleMendoza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer who enjoys plants and writing
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enjoys bug bounties and indie music
+- Trying to keep the plants alive
+- 🌱 Learning Korean and Polish
+- 💬 Ask me about testing
+- 🗣️ Native Serbian, fluent German
+- 🔭 Currently building my dotfiles
+- Haskell
+- C++
+- Python & SQL
+- Dart
+- Perl
+- Python & Django
+- clean code
+- self-hosting
+- CSS
+- Speaks Dutch & Lithuanian
